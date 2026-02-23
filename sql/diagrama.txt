@@ -1,0 +1,18 @@
+DIAGRAMA DE BASE DE DATOS
+=========================
+
+     CLIENTES               PEDIDOS              PRODUCTOS
+  ┌─────────────┐       ┌──────────────┐      ┌─────────────┐
+  │ id_cliente  │◄──────│ id_pedido    │      │ id_producto │
+  │ nombre      │     1 │ id_cliente───┼──┐   │ nombre      │
+  │ email       │       │ id_producto  │  │   │ precio      │
+  │ telefono    │       │ fecha        │  │   │ borrado     │
+  │ borrado     │       └──────────────┘  │   └─────────────┘
+  └─────────────┘              │          │          ▲
+       1                       N          └──────────┘
+                                                 1
+
+RELACIONES:
+- Un cliente puede tener varios pedidos (1:N)
+- Un producto puede estar en varios pedidos (1:N)
+- Cada pedido tiene UN cliente y UN producto
